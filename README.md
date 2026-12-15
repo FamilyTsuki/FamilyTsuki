@@ -7,7 +7,6 @@
 <p align="center">
   <img src="./header.svg" alt="Elie Alban: I build web apps, games and robots" width="100%" />
 </p>
-<h1 align="center">🐱 Tsuki 🐱</h1>
 
 <!-- About Me Section -->
 ## 🐾 About Me
@@ -16,7 +15,7 @@
  ( o.o )    school {  Coda School, Orléans (2nd year) }
   > ^ <     system {  Omarchy (Arch Linux) + Hyprland }
  /     \    method {  test, break, fix, learn, nap, repeat }
-(_______)   games {   Minecraft, Subnautica, The Farmer Was Replaced }
+(_______)   games {   Minecraft, Subnautica, Doki Doki Literature Club!, Fallout }
 ```
 
 ## 🛠️ Tech Stack
