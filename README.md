@@ -47,6 +47,9 @@
   </picture>
 </p>
 
+<p align="center">
+  <img src="./vibrisse" alt="Black Cat" width="600">
+</p>
 <p align="right">
   <img src="./image_chat.png" alt="Black Cat" width="200">
 </p>
