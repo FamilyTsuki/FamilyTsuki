@@ -9,12 +9,14 @@
 <h1 align="center">🐱 Tsuki 🐱</h1>
 
 <!-- About Me Section -->
-## 🧠 About Me
-
-- 🎓 18-year-old student at **Coda School**, Orléans.
-- 💬 I love testing, creating, failing, retrying, and learning with whatever I can get my hands on.
-- 🎮 Huge fan of **Minecraft** and **Subnautica** — I thrive in worlds where you can build and explore.
-- ⚙️ Current goal: Having fun by coding anything and everything.
+## 🐾 About Me
+```text
+  /\_/\     name {    Elie Alban, aka Tsuki }
+ ( o.o )    school {  Coda School, Orléans (2nd year) }
+  > ^ <     system {  Omarchy (Arch Linux) + Hyprland }
+ /     \    method {  test, break, fix, learn, nap, repeat }
+(_______)   games {   Minecraft, Subnautica, The Farmer Was Replaced }
+```
 
 ## 🛠️ Tech Stack
 
@@ -40,6 +42,22 @@
     <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/FamilyTsuki/FamilyTsuki/output/pacman-contribution-graph.svg" />
   </picture>
 </p>
+<details>
+<summary>🐾 <b>Click to pet the cat</b></summary>
+ 
+<br>
+ 
+```text
+      |\      _,,,---,,_
+ZZZzz /,`.-'`'    -.  ;-;;,_
+     |,4-  ) )-,_. ,\ (  `'-'
+    '---''(_/--'  `-'\_)
+ 
+purr... purr... git commit -m "purr"
+```
+ 
+</details>
+
 <h2 align="center">My Work of 2026</h2>
 <p align="center">
   <img src="./image.png" alt="Work of 2026" width="600">
