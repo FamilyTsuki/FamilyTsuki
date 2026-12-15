@@ -20,9 +20,19 @@
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,rust,dart,cs,c,php,html,css,react,vite,threejs,flutter,unity,nodejs,express,fastapi,postgres,mysql,docker,git,github,linux&perline=8" alt="My Tech Stack" />
-</p>
+## 🛠️ Tech Stack
+
+**What I build with**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,vite,threejs,nodejs,express,postgres,mysql,docker" alt="JavaScript, TypeScript, React, Vite, Three.js, Node.js, Express, PostgreSQL, MySQL, Docker" />
+
+**What I also use**
+
+<img src="https://skillicons.dev/icons?i=python,php,html,css,git,github,linux" alt="Python, PHP, HTML, CSS, Git, GitHub, Linux" />
+
+**What I'm sniffing around** 🐾
+
+<img src="https://skillicons.dev/icons?i=rust,dart,flutter,cs,unity,c,fastapi" alt="Rust, Dart, Flutter, C#, Unity, C, FastAPI" />
 
 ## 📊 GitHub Stats
 
