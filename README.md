@@ -19,7 +19,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,python,c,html,css,mysql,git,github,docker&perline=3" alt="My Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,rust,dart,cs,c,php,html,css,react,vite,threejs,flutter,unity,nodejs,express,fastapi,postgres,mysql,docker,git,github,linux&perline=8" alt="My Tech Stack" />
 </p>
 
 ## 📊 GitHub Stats
