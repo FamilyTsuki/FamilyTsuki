@@ -16,29 +16,23 @@
 - 🎮 Huge fan of **Minecraft** and **Subnautica** — I thrive in worlds where you can build and explore.
 - ⚙️ Current goal: Having fun by coding anything and everything.
 
-<!-- Tech Stack Section -->
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <!-- Skill Icons API -->
   <img src="https://skillicons.dev/icons?i=php,python,c,html,css,mysql,git,github,docker&perline=3" alt="My Tech Stack" />
 </p>
 
-<!-- GitHub Metrics Section -->
 ## 📊 GitHub Stats
 
 <p align="center">
-  <!-- Anurag Hazra's github-readme-stats -->
   <img src="https://github-readme-stats.vercel.app/api?username=FamilyTsuki&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FamilyTsuki&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <!-- DenverCoder1's github-readme-streak-stats -->
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=FamilyTsuki&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
-<!-- Contribution Graph -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/FamilyTsuki/FamilyTsuki/output/pacman-contribution-graph-dark.svg" />
@@ -46,9 +40,9 @@
     <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/FamilyTsuki/FamilyTsuki/output/pacman-contribution-graph.svg" />
   </picture>
 </p>
-
+<h2 align="center">My Work of 2026</h2>
 <p align="center">
-  <img src="./vibrisse" alt="Black Cat" width="600">
+  <img src="./image.png" alt="Work of 2026" width="600">
 </p>
 <p align="right">
   <img src="./image_chat.png" alt="Black Cat" width="200">
