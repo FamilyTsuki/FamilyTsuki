@@ -20,8 +20,6 @@
 
 ## 🛠️ Tech Stack
 
-## 🛠️ Tech Stack
-
 **What I build with**
 
 <img src="https://skillicons.dev/icons?i=js,ts,react,vite,threejs,nodejs,express,postgres,mysql,docker" alt="JavaScript, TypeScript, React, Vite, Three.js, Node.js, Express, PostgreSQL, MySQL, Docker" />
