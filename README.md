@@ -32,6 +32,17 @@
 
 <img src="https://skillicons.dev/icons?i=rust,dart,flutter,cs,unity,c,fastapi" alt="Rust, Dart, Flutter, C#, Unity, C, FastAPI" />
 
+## 🧠 AI & Fine-tuning
+
+### I fine-tuned my own GLaDOS. She runs on my PC, and she is not nice.
+
+- **2,588** training examples
+- **Qwen3 4B** fine-tuned with **QLoRA**
+- **100% local** with Ollama
+- Speaks **French and English**, uses **tools**, has **moods**
+
+<sub>Built on dnhkng's open-source GLaDOS project.</sub>
+
 ## 📊 GitHub Stats
 
 <p align="center">
